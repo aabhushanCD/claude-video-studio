@@ -1,0 +1,25 @@
+# Operating system noise
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Regenerable working data (contents ignored, folders kept)
+03-workspace/cache/*
+!03-workspace/cache/.gitkeep
+03-workspace/proxies/*
+!03-workspace/proxies/.gitkeep
+03-workspace/temporary/*
+!03-workspace/temporary/.gitkeep
+03-workspace/logs/*
+!03-workspace/logs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+
+# Large media is intentionally NOT ignored by default, so the project stays
+# self-contained. If you put this folder under version control, uncomment:
+# 01-assets/**/*.mp4
+# 01-assets/**/*.mov
+# 04-output/**/*.mp4
+# 04-output/**/*.mov
